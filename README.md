@@ -32,3 +32,18 @@ The system allows users to issue books, return books, and check the current stat
 4. Run the executable file.
 
 Example:
+===== Library System =====
+Issue Book
+Return Book
+Display Book Status
+Exit
+Enter your choice: 1
+Book issued successfully.
+
+## Author
+Name: Pranjal Vijay Telmasre 
+
+## License
+This project is created for educational purposes.
+
+
